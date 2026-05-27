@@ -267,17 +267,4 @@ gcc -Wall -Wextra -Werror -o test test.c -L. -lftprintf
 
 ---
 
-## 🎁 Bonus Features
-
-If implemented, the bonus part includes:
-
-- **Flags**: `-`, `0`, `.` (width and precision modifiers)
-- **Additional flags**: `#`, `+`, and space (` `)
-- **Field width**: Minimum field width for output
-- **Precision**: Control over number of digits or string length
-
-Bonus implementation requires careful planning to maintain code clarity and avoid excessive complexity.
-
----
-
 *Last updated: May 2026*
